@@ -1,0 +1,6 @@
+{
+  "name": "SI-TECHSTORE",
+  "description": "Sistem Informasi Penjualan & Inventaris Perangkat IT Enterprise",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -25,7 +25,7 @@ const STORE_WHATSAPP_STORAGE_KEY = 'kaneruu_store_whatsapp_v1';
 
 export default function App() {
   useEffect(() => {
-    document.title = 'KANERUU TECHSTORE — Sistem Informasi Penjualan & Inventaris Perangkat IT';
+    document.title = 'KANERUU TECHSTORE — Solusi Perangkat IT & Jaringan';
   }, []);
   const [session, setSession] = useState<Session | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
